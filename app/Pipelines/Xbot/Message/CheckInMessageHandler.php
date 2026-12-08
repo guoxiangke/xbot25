@@ -183,7 +183,7 @@ class CheckInMessageHandler extends BaseXbotHandler
 
         if ($wasRecentlyCreated) {
             // 首次签到 - 先发群消息
-            $groupContent = "{$first}\n🥇今天您是第 {$stats['rank']} 位挑战者";
+            $groupContent = "{$first}\n🥇今天您是第 {$stats['rank']} 位挑战者，请移步永不止息 APP 灵修打卡，主日签到。 http://ybzx.app/t/lcc";
             $this->sendTextMessage($context, $groupContent, $roomWxid);
 
             // 再发个人消息
